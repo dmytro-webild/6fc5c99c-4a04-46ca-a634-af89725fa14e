@@ -64,15 +64,15 @@ export default function LandingPage() {
           imageAlt: "Šefo patiekalas",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/wine-glass-table-setting_74190-4678.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/wine-glass-table-setting_74190-4678.jpg?_wi=1",
           imageAlt: "Stalo serviravimas",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/floor-park_1127-3516.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/floor-park_1127-3516.jpg?_wi=1",
           imageAlt: "Restorano aplinka",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-pouring-champagne-while-celebrating-with-colleagues-office_637285-9629.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-pouring-champagne-while-celebrating-with-colleagues-office_637285-9629.jpg?_wi=1",
           imageAlt: "Verslo susitikimų zona",
         },
       ]}
@@ -115,7 +115,7 @@ export default function LandingPage() {
         {
           title: "Maitinimas vietoje",
           description: "Jaukioje aplinkoje jūsų pietūs taps tikra atgaiva dienos metu.",
-          imageSrc: "http://img.b2bpic.net/free-photo/wine-glass-table-setting_74190-4678.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/wine-glass-table-setting_74190-4678.jpg?_wi=2",
           imageAlt: "Maitinimas",
         },
         {
@@ -127,13 +127,13 @@ export default function LandingPage() {
         {
           title: "Patogi vieta",
           description: "Įsikūrę strategiškoje vietoje prie Orange Office.",
-          imageSrc: "http://img.b2bpic.net/free-photo/floor-park_1127-3516.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/floor-park_1127-3516.jpg?_wi=2",
           imageAlt: "Vieta",
         },
         {
           title: "Tinka verslo susitikimams",
           description: "Reprezentatyvi aplinka tinka tiek susitikimams, tiek poilsiui.",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-pouring-champagne-while-celebrating-with-colleagues-office_637285-9629.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-pouring-champagne-while-celebrating-with-colleagues-office_637285-9629.jpg?_wi=2",
           imageAlt: "Susitikimai",
         },
       ]}
